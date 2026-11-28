@@ -4,6 +4,12 @@ Write-ups of the systems I build, by **Victor Wambua** (Sir Victor). I'm IT & Sy
 
 The code for these projects is private because it handles real people's money or belongs to clients. This repo shows the work without it. Each study covers the problem, what the system does, how it is built, how it is kept safe, and where it stands. Screenshots use made-up data only.
 
+## Business systems
+
+| Study | In one line | Status |
+|---|---|---|
+| [Sir Victor Cafe](studies/sir-victor-cafe.md) | Cybercafe software: locked PCs, a counter app, and the café run from my phone, with signed updates and remote desktop | Pre-launch |
+
 ## Finance systems
 
 | Study | In one line | Status |
