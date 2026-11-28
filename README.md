@@ -8,7 +8,7 @@ The code for these projects is private because it handles real people's money or
 
 | Study | In one line | Status |
 |---|---|---|
-| [Sir Victor Cafe](studies/sir-victor-cafe.md) | Cybercafe software: locked PCs, a counter app, and the café run from my phone, with signed updates and remote desktop | Pre-launch |
+| [Sir Victor Cafe](studies/sir-victor-cafe.md) | Cybercafe software: locked PCs, a counter app, and the café run from a phone, with signed updates and remote desktop | Pre-launch |
 
 ## Finance systems
 
